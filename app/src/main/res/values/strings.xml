@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SimpleWeatherApp</string>
+    <string name="add_city">Add city</string>
+    <string name="add">Add</string>
+    <string name="enter_city_name">Enter City Name</string>
+    <string name="city">City</string>
+    <string name="search_for_cities">Search for cities</string>
+    <string name="search">Search</string>
+    <string name="historical_weather">Historical Weather</string>
+    <string name="back">Back</string>
+    <string name="weather_icon">Weather Icon</string>
+    <string name="weather_details">Weather Details</string>
+    <string name="description">Description</string>
+    <string name="not_available">N/A</string>
+    <string name="temperature">Temperature</string>
+    <string name="humidity">Humidity</string>
+    <string name="humidity_value">%1$d%%</string>
+    <string name="windspeed">Windspeed</string>
+    <string name="windspeed_value">%1$d km/h</string>
+    <string name="temperature_celsius">%1$d°C</string>
+    <string name="back_button">Back</string>
+    <string name="no_cities_added">No cities have been added</string>
+</resources>
